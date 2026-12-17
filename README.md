@@ -1,7 +1,11 @@
-- 🔭 I’m currently working on looking for a my dream job!
-- 🌱 I’m currently learning full stack web development
-- 👯 I’m looking to collaborate on project with new tecnologies
-- 💬 Ask me about anything
-- 📫 How to reach me: jorge.garcia.camp@outlook.com
-- ⚡ Fun fact: love travel, sport, cats!
+### ¡Hola! Soy Jorge 👋
+
+Soy desarrollador Full Stack, con experiencia profesional en aplicaciones web utilizando JavaScript, Node.js, React, Vue y Angular.
+
+He trabajado tanto en frontend como en backend, desarrollando funcionalidades, APIs REST, manteniendo aplicaciones y resolviendo incidencias.
+
+Actualmente estoy cursando el Grado en Ingeniería Informática en la UNED.
+
+📍 Madrid, España  
+📧 jorge.garcia.camp@outlook.com
 
